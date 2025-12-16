@@ -1,5 +1,6 @@
 img{
     border-radius: 5px;
+    border: 2px solid greenyellow;
 }
 .col-md-3{
     margin: 30px !important;
@@ -19,8 +20,14 @@ li{
 }
 #nav-elements{
     text-align: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
     padding: 20px;
-    
+}
+nav a:hover{
+    color: black;
 }
 #title{
     font-size: 30px;
